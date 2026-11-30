@@ -1,5 +1,5 @@
 import React from 'react';
-import type { SkeletonNode } from './types';
+import type { SkeletonNode } from './types.js';
 
 interface SkeletonRendererProps {
   blueprint: SkeletonNode;
