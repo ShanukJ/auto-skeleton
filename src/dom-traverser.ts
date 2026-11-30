@@ -1,4 +1,4 @@
-import type { ElementMeasurement, SkeletonConfig } from './types';
+import type { ElementMeasurement, SkeletonConfig } from './types.js';
 
 function hasSkeletonOff(node: HTMLElement | null): boolean {
   if (!node) return false

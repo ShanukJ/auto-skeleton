@@ -1,4 +1,4 @@
-import type { ElementMeasurement, SkeletonConfig, SkeletonNode } from './types';
+import type { ElementMeasurement, SkeletonConfig, SkeletonNode } from './types.js';
 
 // Table structural elements should never be skeletonized - they preserve structure
 const TABLE_STRUCTURAL_TAGS = ['TABLE', 'THEAD', 'TBODY', 'TFOOT', 'TR'];

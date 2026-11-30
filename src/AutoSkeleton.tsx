@@ -1,8 +1,8 @@
 import React, { useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { traverseAndMeasure } from './dom-traverser';
-import { inferSkeletonNode } from './role-inferencer';
-import { SkeletonRenderer } from './skeleton-renderer';
-import type { SkeletonConfig, SkeletonNode } from './types';
+import { traverseAndMeasure } from './dom-traverser.js';
+import { inferSkeletonNode } from './role-inferencer.js';
+import { SkeletonRenderer } from './skeleton-renderer.js';
+import type { SkeletonConfig, SkeletonNode } from './types.js';
 
 interface AutoSkeletonProps {
   loading: boolean;

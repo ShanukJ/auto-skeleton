@@ -1,2 +1,2 @@
-export { AutoSkeleton } from './AutoSkeleton';
-export type { SkeletonConfig, SkeletonNode } from './types';
+export { AutoSkeleton } from './AutoSkeleton.js';
+export type { SkeletonConfig, SkeletonNode } from './types.js';
